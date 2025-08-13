@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none;
+}
+
+.container {
+  width: 700px;
+  text-align: center;
+}
+
+.create-btn {
+  padding: 10px 20px;
+  background-color: #f59e0b;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.btn-gray {
+  padding: 5px 15px;
+  background-color: #d1d5db;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-green {
+  padding: 5px 15px;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.departments-box {
+  background-color: #b45309;
+  min-height: 300px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  color: white;
+  border-radius: 5px;
+}
+
+.department-card {
+  background-color: #f59e0b;
+  padding: 10px 0px 20px 15px;
+  border-radius: 5px;
+  text-align: left;
+  height: 100px;
+}
+
+.empty-msg-text {
+  grid-column:span 3;
+  text-align: center;
+}
+
+.modal-box {
+  background-color: #b45309;
+  padding: 20px;
+  border-radius: 5px;
+  width: 400px;
+  color: white;
+}
+
+.modal-box input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <section id="boxPage" class="page">
+    <div class="container">
+      <button id="createBtn" class="create-btn">Create Department</button>
+
+      <div id="departmentsContainer" class="departments-box">
+        <p class="empty-msg-text">No departments yet.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="modalPage" class="page hidden">
+    <div class="container">
+      <div class="modal-box">
+        <h2>Create Department</h2>
+         <button type="button" id="cancelBtn" class="btn-gray">Cancel</button>
+        <form id="departmentForm">
+          <input type="text" id="name" placeholder="Name" />
+          <input type="number" id="code" placeholder="Code" />
+          <input type="text" id="description" placeholder="Description" />
+          <div class="form-buttons">
+            <button type="button" id="cancelBtn" class="btn-gray">Cancel</button>
+            <button type="submit" class="btn-green">Create Department</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <script src="index.js"></script>
+</body>
+</html>
